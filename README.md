@@ -5,7 +5,20 @@ paediatric oncology questions? Answers are graded blind against weighted rubrics
 
 - **Model:** Qwen2.5-0.5B-Instruct (Apache-2.0), reimplemented in pure JAX and tested against Transformers
 - **Training data:** MedQuAD, NIH medical Q&A, [lavita/MedQuAD](https://huggingface.co/datasets/lavita/MedQuAD)
-- **Status:** pipeline tested; no full training run or graded benchmark yet
+- **Status:** first training run done (results below); rubric benchmark not graded yet
+
+## Results: run 1
+
+LoRA rank 8, 1,000 steps of batch 4 (4,000 of 10,085 training examples), one seed.
+Test set: 665 examples on medical topics never seen in training.
+
+| Model | Test loss | Test perplexity |
+|---|---|---|
+| Base | 2.01 | 7.47 |
+| Fine-tuned | 1.66 | 5.28 |
+
+Lower loss means the model fits MedQuAD's answers better. It does **not** show that its answers
+are more accurate or safer; that is what the rubric benchmark is for.
 
 Research exercise only. Not for medical advice. Never add hospital or patient data.
 

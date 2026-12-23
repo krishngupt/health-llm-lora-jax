@@ -1,0 +1,13 @@
+{
+  "model": "models/qwen2.5-0.5b-instruct",
+  "data": "data",
+  "out": "results/run1",
+  "steps": 1000,
+  "batch": 4,
+  "max_len": 384,
+  "lr": 0.0002,
+  "rank": 8,
+  "eval_every": 100,
+  "eval_rows": 64,
+  "seed": 0
+}

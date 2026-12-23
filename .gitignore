@@ -4,3 +4,4 @@ data/
 __pycache__/
 .pytest_cache/
 results/smoke/
+results/run1/console.txt
